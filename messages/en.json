@@ -214,56 +214,56 @@
   "TrainingPaths": {
     "subtitle": "Choose Your Path",
     "title_line1": "Every Journey",
-    "title_line2": "Begins Somewhere",
-    "description": "Whether you're building your foundation, pursuing performance or striving for mastery, there is a path designed for your stage of development.",
+    "title_line2": "Starts Somewhere",
+    "description": "Whether you're building your foundation, pursuing peak performance, or striving for mastery, there's a path designed for your stage of development.",
     "plans": {
       "foundation": {
         "name": "FOUNDATION",
         "element": "CHI • EARTH",
-        "tagline": "Build the base that supports everything else.",
-        "description": "The ideal starting point for athletes who want to stop improvising and start progressing with purpose.",
+        "tagline": "Build the foundation that supports everything else.",
+        "description": "The ideal starting point for anyone ready to stop improvising and build consistency, with prehab integrated into every session's warm-up.",
         "features": {
           "f1": "3 training sessions per week",
-          "f2": "Personalized programming",
-          "f3": "Equipment adaptation",
-          "f4": "Goal-oriented progression",
+          "f2": "Personalized programming based on your equipment",
+          "f3": "Warm-ups with prehab blocks included",
+          "f4": "General strength foundation and goal-based progression",
           "f5": "Email support"
         },
         "cta": "Build Your Foundation",
-        "whatsapp_message": "Hi Alejandro! I want to start my training process with the Foundation plan. Can you give me more details?"
+        "whatsapp_message": "Hi Alejandro! I'd like to start my training journey with the Foundation plan. Can you tell me more?"
       },
       "performance": {
         "name": "PERFORMANCE",
         "element": "EARTH • WATER • FIRE",
-        "badge": "MOST POPULAR",
-        "tagline": "Strength, mobility and durability for life at height.",
-        "description": "The perfect balance between strength, mobility and resilience for climbers and rope access technicians.",
+        "badge": "MOST POPULAR • ANCHOR PLAN",
+        "tagline": "5 weekly sessions tailored to your sport, your harness work, or your goals.",
+        "description": "The core of Godai Training: 5 workouts per week with a configurable focus (climbing-specific strength, hiking endurance, or prehab/resilience for rope access), plus dedicated prehab, stability, mobility, and core sessions.",
         "features": {
-          "f1": "3-4 strength sessions",
-          "f2": "2 mobility & prehab sessions",
-          "f3": "Joint health protocols",
-          "f4": "Recovery strategies",
-          "f5": "Performance progression",
+          "f1": "5 training sessions per week with a focus of your choice",
+          "f2": "Strength blocks tailored to your discipline (climbing, hiking, etc.)",
+          "f3": "Dedicated prehab, stability, mobility, and core sessions",
+          "f4": "Prehab integrated into every warm-up",
+          "f5": "Quarterly progress assessments and performance progression",
           "f6": "Priority support"
         },
-        "cta": "Reach Peak Performance",
-        "whatsapp_message": "Hi Alejandro! I'm interested in the Performance plan to boost my physical capacities. How do we start?"
+        "cta": "Choose the Performance Plan",
+        "whatsapp_message": "Hi Alejandro! I'm interested in the Performance plan (5 sessions per week) and tailoring the focus to my discipline. How do we get started?"
       },
       "mastery": {
         "name": "MASTERY",
-        "element": "ALL FIVE ELEMENTS",
-        "tagline": "Personal coaching for serious athletes.",
-        "description": "The highest level of personalization with direct feedback, technique analysis and ongoing coaching.",
+        "element": "THE FIVE ELEMENTS",
+        "tagline": "Precision personal coaching for focused athletes.",
+        "description": "Everything in Performance, with close guidance, video analysis, and ongoing fine-tuning of your strength, technique, and recovery.",
         "features": {
-          "f1": "Everything in Performance",
-          "f2": "Video analysis",
-          "f3": "Technique correction",
-          "f4": "1-on-1 consultations",
+          "f1": "Everything included in Performance (5 sessions + prehab/mobility/core)",
+          "f2": "Video analysis and technique coaching",
+          "f3": "Fine-tuning based on your workload or sports season",
+          "f4": "One-on-one consultations",
           "f5": "WhatsApp support",
           "f6": "Direct coaching"
         },
         "cta": "Pursue Mastery",
-        "whatsapp_message": "Hi Alejandro! I want to take my training to the absolute maximum. I'm interested in the Mastery plan."
+        "whatsapp_message": "Hi Alejandro! I want to take my training to the next level. I'm interested in the Mastery plan."
       }
     },
     "pricing": {

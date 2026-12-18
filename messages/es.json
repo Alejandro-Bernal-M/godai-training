@@ -221,12 +221,12 @@
         "name": "CIMIENTOS",
         "element": "CHI • TIERRA",
         "tagline": "Construye la base que soporta todo lo demás.",
-        "description": "El punto de partida ideal para atletas que quieren dejar de improvisar y comenzar a progresar con propósito.",
+        "description": "El punto de partida ideal para quienes quieren dejar de improvisar y construir constancia, con prehab integrado en el calentamiento de cada sesión.",
         "features": {
           "f1": "3 sesiones de entrenamiento por semana",
-          "f2": "Programación personalizada",
-          "f3": "Adaptación según tu equipamiento",
-          "f4": "Progresión orientada a objetivos",
+          "f2": "Programación personalizada según tu equipamiento",
+          "f3": "Calentamiento con bloques de prehab incluidos",
+          "f4": "Base de fuerza general y progresión por objetivos",
           "f5": "Soporte por correo electrónico"
         },
         "cta": "Construye tus Cimientos",
@@ -235,29 +235,29 @@
       "performance": {
         "name": "RENDIMIENTO",
         "element": "TIERRA • AGUA • FUEGO",
-        "badge": "MÁS POPULAR",
-        "tagline": "Fuerza, movilidad y durabilidad para la vida en las alturas.",
-        "description": "El equilibrio perfecto entre fuerza, movilidad y resiliencia para escaladores y técnicos de acceso por cuerda.",
+        "badge": "MÁS POPULAR • PLAN ANCLA",
+        "tagline": "5 sesiones semanales adaptadas a tu deporte o tus metas.",
+        "description": "El núcleo de Godai Training: 5 entrenamientos por semana con énfasis configurable (fuerza específica para escalada, resistencia para la montaña o prehab/resiliencia para acceso por cuerdas), más sesiones dedicadas de prehab, estabilidad, movilidad y core.",
         "features": {
-          "f1": "3-4 sesiones de fuerza",
-          "f2": "2 sesiones de movilidad y prehab",
-          "f3": "Protocolos de salud articular",
-          "f4": "Estrategias de recuperación",
-          "f5": "Progresión de rendimiento",
+          "f1": "5 sesiones de entrenamiento por semana con énfasis a elegir",
+          "f2": "Bloques de fuerza adaptados a tu disciplina (escalada, hiking, etc.)",
+          "f3": "Sesiones dedicadas de prehab, estabilidad, movilidad y core",
+          "f4": "Prehab integrado en cada calentamiento",
+          "f5": "Evaluación de progreso trimestral y progresión de rendimiento",
           "f6": "Soporte prioritario"
         },
-        "cta": "Alcanza tu Rendimiento Óptimo",
-        "whatsapp_message": "¡Hola Alejandro! Estoy interesado en el plan Rendimiento para potenciar mis capacidades físicas. ¿Cómo comenzamos?"
+        "cta": "Elegir Plan Rendimiento",
+        "whatsapp_message": "¡Hola Alejandro! Me interesa el plan Rendimiento (5 sesiones semanales) para adaptar el enfoque a mi disciplina. ¿Cómo comenzamos?"
       },
       "mastery": {
         "name": "MAESTRÍA",
         "element": "LOS CINCO ELEMENTOS",
-        "tagline": "Coaching personal para atletas enfocados.",
-        "description": "El nivel más alto de personalización con retroalimentación directa, análisis técnico y acompañamiento continuo.",
+        "tagline": "Coaching personal de alta precisión para atletas enfocados.",
+        "description": "Todo lo de Rendimiento con acompañamiento cercano, análisis de video y ajustes finos continuos sobre fuerza, técnica y recuperación.",
         "features": {
-          "f1": "Todo lo incluido en Rendimiento",
-          "f2": "Análisis de video",
-          "f3": "Corrección de técnica",
+          "f1": "Todo lo incluido en Rendimiento (5 sesiones + prehab/movilidad/core)",
+          "f2": "Análisis de video y corrección de técnica",
+          "f3": "Ajustes finos según carga laboral o temporada deportiva",
           "f4": "Consultas 1 a 1",
           "f5": "Soporte por WhatsApp",
           "f6": "Coaching directo"
